@@ -3,6 +3,8 @@
 
 ![image](https://user-images.githubusercontent.com/59961350/192254422-74c18172-34f8-4096-a23a-dfc6c8877d31.png)
 
+> 연관된 객체 애그리거트 분리 <br>
+애그리거트 간 **대체키(token)** 사용으로 연관관계 형성
 
 - member(회원)
 - login(로그인)
@@ -12,8 +14,6 @@
 - payment(결제)
 - coupon(쿠폰)
 
-연관된 객체 애그리거트 분리 <br>
-애그리거트 간 **대체키(token)** 사용으로 연관관계 형성
 
 <br>
 
