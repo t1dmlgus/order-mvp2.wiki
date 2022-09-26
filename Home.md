@@ -11,7 +11,7 @@ Order-mvp.v2 는 회원, 상품, 주문, 쿠폰 등 이커머스 전반적인 �
 ## Architecture
 
 - [도메인](https://github.com/t1dmlgus/order-mvp2/wiki/Architecture(order-core))
-- [프로젝트 구조](https://github.com/t1dmlgus/order-mvp2/wiki/Architecture(order-core)/#프로젝트 구조)
+- [프로젝트 구조](https://github.com/t1dmlgus/order-mvp2/wiki/Architecture(order-core)/#프로젝트-구조)
 - [ERD](https://github.com/t1dmlgus/order-mvp2/wiki/Architecture(order-core)/#erd)
 
 
