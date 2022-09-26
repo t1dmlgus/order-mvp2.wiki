@@ -1,3 +1,18 @@
+
+## 도메인
+
+- member(회원)
+- order(주문)
+- order-line(주문상품)
+- product(상품)
+- coupon(쿠폰)
+
+연관된 도메인 간 애그리거트 형성 <br>
+애그리거트 간 대채키(token) 사용하여 연관관계 형성
+
+<br>
+
+
 ## 프로젝트 구조
 
 order-core 모듈 구조(도메인의 엔티티 및 비즈니스 로직, 공통 패키지)
@@ -74,4 +89,14 @@ src
     - domain: 엔티티, 벨튜 타입 및 비즈니스 로직
     - infrastructure: 구현체****
     - 기타: 도메인 별 분리(member, order, product)
+
+<br>
+
+## ERD
+
+![image](https://user-images.githubusercontent.com/59961350/192219446-139b12e6-d932-4914-abd3-fa70c78b9af0.png)
+
+
+
+
 
