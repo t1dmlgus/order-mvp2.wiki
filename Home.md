@@ -17,12 +17,14 @@ Order-mvp.v2 는 회원, 상품, 주문, 쿠폰 등 이커머스 전반적인 �
 
 ## API
 - [API 디자인](https://github.com/t1dmlgus/order-mvp2/wiki/API-Design)
-- [API 명세](https://github.com/t1dmlgus/order-mvp2/wiki/API-%EB%AA%85%EC%84%B8)
+- [API 명세](https://github.com/t1dmlgus/order-mvp2/wiki/API-Design)
 
 
 ## Trouble Shooting
 
-
+- 도메인 연관관계 설정
+- 다형성을 적용한 쿠폰 기능 구현(전략패턴)
+- 상품 재고 동시성 이슈
 
 ## 인사이트
 
