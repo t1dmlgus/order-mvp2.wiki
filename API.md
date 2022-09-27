@@ -19,7 +19,8 @@
 
 ### 회원
 
-![image](https://user-images.githubusercontent.com/59961350/192415125-e1fe9468-2d1f-432b-bb4c-fec3aec5c39b.png)
+![image](https://user-images.githubusercontent.com/59961350/192460161-a68c38a5-ef2a-4285-91c0-5cc89e539fec.png)
+
 
 
 ### 상품
