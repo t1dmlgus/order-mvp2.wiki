@@ -14,3 +14,12 @@
 
 ![image](https://user-images.githubusercontent.com/59961350/192235158-b7aa8633-fa39-47c2-8f2c-f7df2dd92bff.png)
 
+
+## API
+
+### 회원
+
+![image](https://user-images.githubusercontent.com/59961350/192415125-e1fe9468-2d1f-432b-bb4c-fec3aec5c39b.png)
+
+
+
