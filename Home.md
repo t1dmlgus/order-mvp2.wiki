@@ -1,7 +1,7 @@
 
 ## 개요
 
-Order-mvp.v2 는 회원, 상품, 주문, 쿠폰 등 전반적인 이커머스 서비스의 flow를 구현한 프로젝트입니다. <br>
+Order-mvp.v2 는 회원, 상품, 주문, 쿠폰 등 요구사항과 도메인 규칙을 바탕으로 구현한 e-commerce 서비스입니다. <br>
 
 
 - [요구사항](https://github.com/t1dmlgus/order-mvp2/wiki/Summery)
@@ -21,7 +21,8 @@ Order-mvp.v2 는 회원, 상품, 주문, 쿠폰 등 전반적인 이커머스 �
 
 ## API
 
-API 설계 관점은 data 내 전달하고자 하는 리소스명을 명확하게 작성하고자 하였으며, 성공응답과 에러응답을 나누어 일관된 데이터 포맷작성을 고려하였습니다.
+API 설계 관점은 data 내 전달하고자 하는 리소스와, 요청 실패 시 예외코드나 메시지를 **명확하게 전달**하는 것을 중점을 두었습니다. <br>
+성공응답과 에러응답을 나누어 일관된 데이터 포맷작성을 고려하였습니다.
 
 - [API 디자인](https://github.com/t1dmlgus/order-mvp2/wiki/API)
 - [API 명세](https://github.com/t1dmlgus/order-mvp2/wiki/API/#API-명세)
