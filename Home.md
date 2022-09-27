@@ -17,7 +17,7 @@ Order-mvp.v2 는 회원, 상품, 주문, 쿠폰 등 이커머스 전반적인 �
 
 ## API
 - [API 디자인](https://github.com/t1dmlgus/order-mvp2/wiki/API-Design)
-- [API 명세](https://github.com/t1dmlgus/order-mvp2/wiki/API-Design)
+- [API 명세](https://github.com/t1dmlgus/order-mvp2/wiki/API-Design/#API-명세)
 
 
 ## Trouble Shooting
