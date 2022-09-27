@@ -15,7 +15,7 @@
 ![image](https://user-images.githubusercontent.com/59961350/192235158-b7aa8633-fa39-47c2-8f2c-f7df2dd92bff.png)
 
 
-## API
+## API 명세
 
 ### 회원
 
@@ -24,6 +24,10 @@
 
 ### 상품
 
-![image](https://user-images.githubusercontent.com/59961350/192419873-bbdaf955-f517-454d-81f1-c114a58fff43.png)
+![image](https://user-images.githubusercontent.com/59961350/192420865-4884a57b-d032-4852-86ca-4c8c4ee87cc6.png)
+
+### 주문
+
+![image](https://user-images.githubusercontent.com/59961350/192421176-5afd0225-bc0f-4dd1-b997-b24cb2b2209f.png)
 
 
