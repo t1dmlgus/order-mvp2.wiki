@@ -60,3 +60,26 @@
 2. 결제 수단을 선택하여 결제를 진행한다.
 3. email 로 결제가 완료되었다는 알림메시지를 받는다.
 
+<br>
+
+## 개발 프로세스
+
+### git-flow
+
+![image](https://user-images.githubusercontent.com/59961350/192477008-56579c8a-4efa-4ea0-afa9-f4c4710099b7.png)
+
+
+#### Main 
+  - Production에 출시가 가능한 브랜치
+  - Main Branch에서 tag를 만들고 Production에 배포
+<!--  - Master(Main) Branch에서 tag를 만들고 Production에 배포 -->
+
+#### Develop
+  - 개발이 완료된 최신 브랜치
+  - 신규 개발된 내역이 처음 합쳐지는 브랜치
+
+#### Feature
+  - 각 기능을 개발하는 브랜치
+  - 기능 개발 단위로 Feature 브랜치가 생성됨 <br>
+    `feature/{모듈}/{기능}`
+
