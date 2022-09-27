@@ -30,8 +30,9 @@
 
  1. 결제 시 회원은 쿠폰(유효한)을 사용할 수 있다. 
 
+<br>
 
-## Usecase(시나리오)
+## use-case(시나리오)
 
 ### 회원가입
 
@@ -62,7 +63,31 @@
 
 <br>
 
+
 ## 개발 프로세스
+
+### 이슈등록
+`fature`, `bug` label 과 같이 이슈를 생성한다. <br>
+등록된 이슈는 git-flow 전략에 맞게 브랜치를 생성하여 구현한다.
+
+### pull-request
+
+#### [develop]
+feature 기능이 완료 된 후, develop 브랜치에 pull-requests 올린다.
+- 이슈내용
+- 구현
+- 테스트
+- 기타사항
+
+<!-- #### [main]
+
+스프린트 완료 후, Production 버전으로 배포하기 위해 Main 브랜치에 pull-requests 올린다. -->
+
+
+
+<br>
+
+## 브랜치 전략
 
 ### git-flow
 
