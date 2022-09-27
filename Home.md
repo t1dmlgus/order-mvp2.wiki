@@ -6,6 +6,9 @@ Order-mvp.v2 는 회원, 상품, 주문, 쿠폰 등 요구사항과 도메인 �
 
 - [요구사항](https://github.com/t1dmlgus/order-mvp2/wiki/Summery)
 - [Usecase](https://github.com/t1dmlgus/order-mvp2/wiki/Summery/#Usecase)
+- [개발 프로세스](https://github.com/t1dmlgus/order-mvp2/wiki/Summery/#개발-프로세스)
+- [브랜치 전략](https://github.com/t1dmlgus/order-mvp2/wiki/Summery/#브랜치-전략)
+
 
 <br>
 
